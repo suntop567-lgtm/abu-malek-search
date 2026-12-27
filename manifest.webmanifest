@@ -1,0 +1,20 @@
+{
+  "name": "محرك بحث أبو مالك علام",
+  "short_name": "أبو مالك علام",
+  "description": "محرك بحث ثابت طول العمر لأخبار نادي سموحة منذ عام 2027، ويتحدث يوميًا",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "theme_color": "#0b2a5b",
+  "background_color": "#0b2a5b",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
